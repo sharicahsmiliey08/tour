@@ -1,0 +1,116 @@
+/* General Page Styling */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color:aquamarine;
+    color:black;
+}
+
+/* Header and Navigation */
+header {
+    background-color:green;
+    color: black;
+    padding: 15px 0;
+    text-align:center;
+    border: black;
+    box-shadow: black;
+    padding: 10pxs;
+    font-style: italic;
+    font-weight: 100;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color:whitesmoke;
+    text-decoration: none;
+    font-weight: bold;
+    font-style: italic;
+}
+
+nav ul li a.active, nav ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Sections */
+main {
+    background-color:aquamarine;
+    padding: 20px;
+    text-align: left;
+
+}
+
+.home-img, .about-img {
+    width: 50%;
+    max-width: 100px;
+    border-radius: 20px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    width: 200;
+    height: 50;
+}
+
+/* Form Styling */
+form {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    margin: 0 auto;
+    gap: 10px;
+}
+
+input, textarea {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background-color:aquamarine;
+    color: black;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #3aafa9;
+}
+
+/* Footer */
+footer {
+    background-color: #17252a;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 30px;
+}
+body{
+    background-color: aquamarine;
+    color: #17252a;
+}<body>
+    <style>
+        header{
+            background-color:green;
+            border: 5rem;
+            border-radius: 5rem;
+            box-shadow: 4rem  black;
+            padding: 10px;
+            text-align: center;
+            font-style:initial
+        }
+        body{
+            background-color:aquamarine;
+            color: black;
+        }
